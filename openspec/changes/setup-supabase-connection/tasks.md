@@ -9,8 +9,8 @@
 - [x] 2.3 Confirm Git ignores `.env.local`
 
 ## 3. Supabase clients
-- [ ] 3.1 Create `src/lib/supabase/client.ts` (browser client)
-- [ ] 3.2 Create `src/lib/supabase/server.ts` (server client)
+- [x] 3.1 Create `src/lib/supabase/client.ts` (browser client)
+- [x] 3.2 Create `src/lib/supabase/server.ts` (server client)
 
 ## 4. Connection check page
 - [ ] 4.1 Create a server page at `src/app/db-check/page.tsx` that tests the connection
