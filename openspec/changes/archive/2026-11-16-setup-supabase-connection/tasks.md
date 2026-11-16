@@ -13,10 +13,10 @@
 - [x] 3.2 Create `src/lib/supabase/server.ts` (server client)
 
 ## 4. Connection check page
-- [ ] 4.1 Create a server page at `src/app/db-check/page.tsx` that tests the connection
-- [ ] 4.2 Verify the success message with correct keys
-- [ ] 4.3 Verify the error message with a wrong key
+- [x] 4.1 Create a server page at `src/app/db-check/page.tsx` that tests the connection
+- [x] 4.2 Verify the success message with correct keys
+- [x] 4.3 Verify the error message with a wrong key
 
 ## 5. Wrap up
-- [ ] 5.1 Run `openspec validate setup-supabase-connection`
-- [ ] 5.2 Archive the change with `openspec archive setup-supabase-connection`
+- [x] 5.1 Run `openspec validate setup-supabase-connection`
+- [x] 5.2 Archive the change with `openspec archive setup-supabase-connection`
