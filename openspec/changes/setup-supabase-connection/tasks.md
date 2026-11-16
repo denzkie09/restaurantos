@@ -4,9 +4,9 @@
 - [x] 1.2 Copy the project URL and the publishable key from the dashboard
 
 ## 2. Install and configure
-- [ ] 2.1 Install `@supabase/supabase-js` and `@supabase/ssr`
-- [ ] 2.2 Create `.env.local` with `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
-- [ ] 2.3 Confirm Git ignores `.env.local`
+- [x] 2.1 Install `@supabase/supabase-js` and `@supabase/ssr`
+- [x] 2.2 Create `.env.local` with `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`
+- [x] 2.3 Confirm Git ignores `.env.local`
 
 ## 3. Supabase clients
 - [ ] 3.1 Create `src/lib/supabase/client.ts` (browser client)
