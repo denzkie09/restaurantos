@@ -1,9 +1,9 @@
 ## 1. Write the migration
-- [ ] 1.1 Create the folder `supabase/migrations/` and the file `20261117000000_create_tenant_tables.sql`
-- [ ] 1.2 Write the `restaurants` table (uuid id, name, created_at)
-- [ ] 1.3 Write the `memberships` table (id, user_id, restaurant_id, role with CHECK, created_at, unique pair)
-- [ ] 1.4 Add an index on `memberships(restaurant_id)`
-- [ ] 1.5 Enable Row-Level Security on both tables
+- [x] 1.1 Create the folder `supabase/migrations/` and the file `20261117000000_create_tenant_tables.sql`
+- [x] 1.2 Write the `restaurants` table (uuid id, name, created_at)
+- [x] 1.3 Write the `memberships` table (id, user_id, restaurant_id, role with CHECK, created_at, unique pair)
+- [x] 1.4 Add an index on `memberships(restaurant_id)`
+- [x] 1.5 Enable Row-Level Security on both tables
 
 ## 2. Apply the migration
 - [ ] 2.1 Create the tables by running the file's SQL once in the Supabase SQL Editor
