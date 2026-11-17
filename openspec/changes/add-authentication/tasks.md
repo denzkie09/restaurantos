@@ -1,6 +1,6 @@
 ## 1. Supabase settings
-- [ ] 1.1 In the dashboard's Authentication settings, turn off "Confirm email" while developing
-- [ ] 1.2 Set the minimum password length to 8
+- [x] 1.1 In the dashboard's Authentication settings, turn off "Confirm email" while developing
+- [x] 1.2 Set the minimum password length to 8
 
 ## 2. Session refresh
 - [ ] 2.1 Create `src/lib/supabase/proxy.ts` with an `updateSession` helper that refreshes the session and checks the user with `getClaims`
