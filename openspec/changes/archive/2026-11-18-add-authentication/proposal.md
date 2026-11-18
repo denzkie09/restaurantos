@@ -1,4 +1,4 @@
-## 
+## Why
 Restaurant owners need to create an account and sign in before any restaurant feature can exist. Supabase stores accounts and login sessions, but the app still needs pages to sign up and log in, and a way for server code to know who is signed in on every request.
 
 ## What Changes

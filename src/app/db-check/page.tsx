@@ -1,7 +1,9 @@
 import {createClient} from '@/lib/supabase/server'
 import {Suspense} from 'react'
+import {connection} from 'next/server'
 
 async function ConnectionStatus() {
+    await connection()
     let ok =false
     let message =''
     try{
@@ -22,7 +24,7 @@ async function ConnectionStatus() {
 
     return (
         <p className={ok ? 'text-green-600' : 'text-red-600'}>
-            {ok ? 'Connection to Supabase.' : `Connection failed: ${message}`}
+            {ok ? 'Connected to Supabase.' : `Connection failed: ${message}`}
         </p>
         
     )

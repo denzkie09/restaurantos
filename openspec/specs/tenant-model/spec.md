@@ -1,7 +1,7 @@
 # tenant-model Specification
 
 ## Purpose
-TBD - created by archiving change add-tenant-tables. Update Purpose after archive.
+Defines how RestaurantOS separates restaurants (tenants) in one database: the restaurants and memberships tables, fixed roles, and Row-Level Security that denies access by default.
 
 ## Requirements
 

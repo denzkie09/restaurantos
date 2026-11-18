@@ -31,8 +31,8 @@
 - [x] 7.4 Log in with a wrong password and confirm an error appears
 - [x] 7.5 Open `/dashboard` while signed out and confirm the redirect to `/login`
 - [x] 7.6 Log out, press the browser's back button, and confirm `/dashboard` still redirects to `/login`
-- [ ] 7.7 Stay signed in across several pages and confirm you are not signed out
+- [x] 7.7 Stay signed in across several pages and confirm you are not signed out
 
 ## 8. Wrap up
-- [ ] 8.1 Run `openspec validate add-authentication`
-- [ ] 8.2 Archive the change with `openspec archive add-authentication`
+- [x] 8.1 Run `openspec validate add-authentication`
+- [x] 8.2 Archive the change with `openspec archive add-authentication`

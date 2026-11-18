@@ -1,7 +1,7 @@
 # database-connection Specification
 
 ## Purpose
-TBD - created by archiving change setup-supabase-connection. Update Purpose after archive.
+Connects the RestaurantOS Next.js app to its Supabase project with separate browser and server clients, and provides a page to confirm the connection works.
 
 ## Requirements
 
