@@ -17,12 +17,12 @@
 - [x] 4.2 Show the signed-in user's email on the page
 
 ## 5. Login
-- [ ] 5.1 Create a Server Action for login in `src/app/login/actions.ts`
-- [ ] 5.2 Create the login form component and the page at `src/app/login/page.tsx`
+- [x] 5.1 Create a Server Action for login in `src/app/login/actions.ts`
+- [x] 5.2 Create the login form component and the page at `src/app/login/page.tsx`
 
 ## 6. Logout
-- [ ] 6.1 Create a Server Action for logout
-- [ ] 6.2 Add a logout button (a form) to the dashboard
+- [x] 6.1 Create a Server Action for logout
+- [x] 6.2 Add a logout button (a form) to the dashboard
 
 ## 7. Verify against the spec
 - [x] 7.1 Sign up with the test email and confirm the account appears in the dashboard Users list
@@ -30,7 +30,7 @@
 - [x] 7.3 Log in with the right password and confirm you land on the dashboard with your email shown
 - [x] 7.4 Log in with a wrong password and confirm an error appears
 - [x] 7.5 Open `/dashboard` while signed out and confirm the redirect to `/login`
-- [ ] 7.6 Log out, press the browser's back button, and confirm `/dashboard` still redirects to `/login`
+- [x] 7.6 Log out, press the browser's back button, and confirm `/dashboard` still redirects to `/login`
 - [ ] 7.7 Stay signed in across several pages and confirm you are not signed out
 
 ## 8. Wrap up
