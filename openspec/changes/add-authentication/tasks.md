@@ -3,9 +3,9 @@
 - [x] 1.2 Set the minimum password length to 8
 
 ## 2. Session refresh
-- [ ] 2.1 Create `src/lib/supabase/proxy.ts` with an `updateSession` helper that refreshes the session and checks the user with `getClaims`
-- [ ] 2.2 Create `src/proxy.ts` that calls the helper on each request
-- [ ] 2.3 Add the redirect for signed-out visitors, leaving `/login` and `/signup` public
+- [x] 2.1 Create `src/lib/supabase/proxy.ts` with an `updateSession` helper that refreshes the session and checks the user with `getClaims`
+- [x] 2.2 Create `src/proxy.ts` that calls the helper on each request
+- [x] 2.3 Add the redirect for signed-out visitors, leaving `/login` and `/signup` public
 
 ## 3. Sign-up
 - [ ] 3.1 Create a Server Action for sign-up in `src/app/signup/actions.ts`
