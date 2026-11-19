@@ -1,8 +1,8 @@
 ## 1. Write the migration
-- [ ] 1.1 Create `supabase/migrations/20261119000000_add_restaurant_access.sql`
-- [ ] 1.2 Write the `is_restaurant_member` helper function
-- [ ] 1.3 Write the read policies for `restaurants` and `memberships`
-- [ ] 1.4 Write the `create_restaurant` function
+- [x] 1.1 Create `supabase/migrations/20261119000000_add_restaurant_access.sql`
+- [x] 1.2 Write the `is_restaurant_member` helper function
+- [x] 1.3 Write the read policies for `restaurants` and `memberships`
+- [x] 1.4 Write the `create_restaurant` function
 - [ ] 1.5 Lock down who can run the function
 - [ ] 1.6 Revoke direct write privileges on both tables
 
