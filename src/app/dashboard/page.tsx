@@ -3,6 +3,7 @@ import {redirect} from 'next/navigation'
 import {createClient} from '@/lib/supabase/server'
 import {connection} from 'next/server'
 import {logOut} from './actions'
+import {getCurrentRestaurant} from '@/lib/restaurant'
 
 async function DashboardContent(){
     await connection()
@@ -14,8 +15,14 @@ async function DashboardContent(){
     if (!user){
         redirect('/login')
     }
+    const restaurant =await getCurrentRestaurant()
+
+    if (!restaurant){
+      redirect('/onboarding')
+    }
     return (
       <div className="flex flex-col gap-3">
+        <h2 className="text-x1 font-semibold">{restaurant.name}</h2>
         <p>Signed in as {user.email}</p>
         <form action={logOut}>
           <button type="submit" className ="rounded bg-black p-2 text-white">
