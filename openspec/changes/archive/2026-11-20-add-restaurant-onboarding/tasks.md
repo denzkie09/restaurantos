@@ -28,6 +28,6 @@
 - [x] 5.9 Delete the test restaurants
 
 ## 6. Wrap up
-- [ ] 6.1 Run `openspec validate add-restaurant-onboarding`
-- [ ] 6.2 Archive with `openspec archive add-restaurant-onboarding`, answering Y to update the specs
-- [ ] 6.3 Write a real Purpose line in the new main specs
+- [x] 6.1 Run `openspec validate add-restaurant-onboarding`
+- [x] 6.2 Archive with `openspec archive add-restaurant-onboarding`, answering Y to update the specs
+- [x] 6.3 Write a real Purpose line in the new main specs
