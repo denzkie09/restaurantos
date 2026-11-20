@@ -1,5 +1,5 @@
 ## 1. Restaurant lookup
-- [ ] 1.1 Create `src/lib/restaurant.ts` with a `getCurrentRestaurant` function that returns the signed-in user's restaurant, or null
+- [x] 1.1 Create `src/lib/restaurant.ts` with a `getCurrentRestaurant` function that returns the signed-in user's restaurant, or null
 
 ## 2. Server Action
 - [ ] 2.1 Create `src/app/onboarding/actions.ts` with a `createRestaurant` action
