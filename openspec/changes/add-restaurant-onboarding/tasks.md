@@ -13,18 +13,18 @@
 - [x] 3.2 Create `src/app/onboarding/page.tsx` that redirects signed-out users to `/login` and users who already have a restaurant to `/dashboard`
 
 ## 4. Dashboard
-- [ ] 4.1 Make the dashboard redirect users with no restaurant to `/onboarding`
-- [ ] 4.2 Show the restaurant's name on the dashboard
+- [x] 4.1 Make the dashboard redirect users with no restaurant to `/onboarding`
+- [x] 4.2 Show the restaurant's name on the dashboard
 
 ## 5. Verify against the spec
-- [ ] 5.1 With a test user who has no restaurant, open `/dashboard` and confirm the redirect to `/onboarding`
-- [ ] 5.2 Submit a blank name and confirm the form shows a clear message and nothing is created
-- [ ] 5.3 Submit a valid name and confirm you land on the dashboard showing that name
-- [ ] 5.4 Open `/onboarding` again and confirm the redirect to `/dashboard`
-- [ ] 5.5 Open `/onboarding` while signed out and confirm the redirect to `/login`
-- [ ] 5.6 Log in as the second test user, create a different restaurant, and confirm each dashboard shows only its own
-- [ ] 5.7 Confirm the button is disabled while the request is running
-- [ ] 5.8 Confirm a database failure shows a general message and not the raw error
+- [x] 5.1 With a test user who has no restaurant, open `/dashboard` and confirm the redirect to `/onboarding`
+- [x] 5.2 Submit a blank name and confirm the form shows a clear message and nothing is created
+- [x] 5.3 Submit a valid name and confirm you land on the dashboard showing that name
+- [x] 5.4 Open `/onboarding` again and confirm the redirect to `/dashboard`
+- [x] 5.5 Open `/onboarding` while signed out and confirm the redirect to `/login`
+- [x] 5.6 Log in as the second test user, create a different restaurant, and confirm each dashboard shows only its own
+- [x] 5.7 Confirm the button is disabled while the request is running
+- [x] 5.8 Confirm a database failure shows a general message and not the raw error
 - [ ] 5.9 Delete the test restaurants
 
 ## 6. Wrap up
