@@ -25,9 +25,9 @@
 - [x] 5.6 Log in as the second test user, create a different restaurant, and confirm each dashboard shows only its own
 - [x] 5.7 Confirm the button is disabled while the request is running
 - [x] 5.8 Confirm a database failure shows a general message and not the raw error
-- [ ] 5.9 Delete the test restaurants
+- [x] 5.9 Delete the test restaurants
 
 ## 6. Wrap up
 - [ ] 6.1 Run `openspec validate add-restaurant-onboarding`
 - [ ] 6.2 Archive with `openspec archive add-restaurant-onboarding`, answering Y to update the specs
-- [ ] 6.3 Write a real Purpose line in the new main spec
+- [ ] 6.3 Write a real Purpose line in the new main specs
