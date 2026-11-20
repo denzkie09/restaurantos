@@ -8,8 +8,8 @@
 - [x] 1.7 Write the insert, update, and delete policies
 
 ## 2. Apply the migration
-- [ ] 2.1 Check the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor
-- [ ] 2.2 Confirm in the Table Editor that both tables exist with RLS enabled and their policies listed
+- [x] 2.1 Check the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor
+- [x] 2.2 Confirm in the Table Editor that both tables exist with RLS enabled and their policies listed
 
 ## 3. Verify against the spec
 - [ ] 3.1 Set up the test data: user A owns a restaurant, user B owns a second one, and B is added as a `cashier` in A's restaurant
