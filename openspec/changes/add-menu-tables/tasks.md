@@ -1,11 +1,11 @@
 ## 1. Write the migration
-- [ ] 1.1 Create `supabase/migrations/20261120000000_add_menu_tables.sql`
-- [ ] 1.2 Write the `categories` table with its checks and unique rules
-- [ ] 1.3 Write the `menu_items` table with the composite foreign key
-- [ ] 1.4 Write the `has_restaurant_role` helper function and lock down who can run it
-- [ ] 1.5 Enable Row-Level Security and set the table privileges
-- [ ] 1.6 Write the read policies
-- [ ] 1.7 Write the insert, update, and delete policies
+- [x] 1.1 Create `supabase/migrations/20261120000000_add_menu_tables.sql`
+- [x] 1.2 Write the `categories` table with its checks and unique rules
+- [x] 1.3 Write the `menu_items` table with the composite foreign key
+- [x] 1.4 Write the `has_restaurant_role` helper function and lock down who can run it
+- [x] 1.5 Enable Row-Level Security and set the table privileges
+- [x] 1.6 Write the read policies
+- [x] 1.7 Write the insert, update, and delete policies
 
 ## 2. Apply the migration
 - [ ] 2.1 Check the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor
