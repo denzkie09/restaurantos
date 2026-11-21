@@ -1,6 +1,6 @@
 ## 1. Money helpers
-- [ ] 1.1 Create `src/lib/money.ts` with `pesosToCentavos`, which turns typed text into whole centavos or null
-- [ ] 1.2 Add `formatCentavos` to the same file, which turns centavos into a display string like ₱65.00
+- [x] 1.1 Create `src/lib/money.ts` with `pesosToCentavos`, which turns typed text into whole centavos or null
+- [x] 1.2 Add `formatCentavos` to the same file, which turns centavos into a display string like ₱65.00
 
 ## 2. Lookup includes the role
 - [ ] 2.1 Change `getCurrentRestaurant` in `src/lib/restaurant.ts` to also return the user's role
