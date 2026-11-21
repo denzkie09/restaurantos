@@ -3,15 +3,15 @@
 - [x] 1.2 Add `formatCentavos` to the same file, which turns centavos into a display string like ₱65.00
 
 ## 2. Lookup includes the role
-- [ ] 2.1 Change `getCurrentRestaurant` in `src/lib/restaurant.ts` to also return the user's role
-- [ ] 2.2 Check that the dashboard and the onboarding page still behave as before
+- [x] 2.1 Change `getCurrentRestaurant` in `src/lib/restaurant.ts` to also return the user's role
+- [x] 2.2 Check that the dashboard and the onboarding page still behave as before
 
 ## 3. Server Actions
-- [ ] 3.1 Create `src/app/menu/actions.ts` with an `addCategory` action
-- [ ] 3.2 Add an `addMenuItem` action that converts the price and validates the name
-- [ ] 3.3 Add a `setAvailability` action
-- [ ] 3.4 Add a `deleteMenuItem` action
-- [ ] 3.5 Turn known database errors into friendly messages, and call `revalidatePath` after each write
+- [x] 3.1 Create `src/app/menu/actions.ts` with an `addCategory` action
+- [x] 3.2 Add an `addMenuItem` action that converts the price and validates the name
+- [x] 3.3 Add a `setAvailability` action
+- [x] 3.4 Add a `deleteMenuItem` action
+- [x] 3.5 Turn known database errors into friendly messages, and call `revalidatePath` after each write
 
 ## 4. Forms
 - [ ] 4.1 Create `src/app/menu/add-category-form.tsx` using `useActionState`
