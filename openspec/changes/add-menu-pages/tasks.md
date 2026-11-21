@@ -14,7 +14,7 @@
 - [x] 3.5 Turn known database errors into friendly messages, and call `revalidatePath` after each write
 
 ## 4. Forms
-- [ ] 4.1 Create `src/app/menu/add-category-form.tsx` using `useActionState`
+- [x] 4.1 Create `src/app/menu/add-category-form.tsx` using `useActionState`
 - [ ] 4.2 Create `src/app/menu/add-item-form.tsx` with name, price, and category fields
 
 ## 5. Menu page
