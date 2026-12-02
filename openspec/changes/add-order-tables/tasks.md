@@ -1,12 +1,12 @@
 ## 1. Write the migration
-- [ ] 1.1 Create `supabase/migrations/20261202000000_add_order_tables.sql`
-- [ ] 1.2 Add `unique (id, restaurant_id)` to `menu_items`, so lines can point at the pair
-- [ ] 1.3 Write the `orders` table with its checks and unique rules
-- [ ] 1.4 Write the `order_items` table with its composite foreign keys, plus the indexes
-- [ ] 1.5 Write `create_order`: caller, role, and cart checks
-- [ ] 1.6 Finish `create_order`: price lookup, total, inserts, and duplicate handling
-- [ ] 1.7 Lock down who can run `create_order`
-- [ ] 1.8 Enable Row-Level Security, set the table privileges, and add the read policies
+- [x] 1.1 Create `supabase/migrations/20261202000000_add_order_tables.sql`
+- [x] 1.2 Add `unique (id, restaurant_id)` to `menu_items`, so lines can point at the pair
+- [x] 1.3 Write the `orders` table with its checks and unique rules
+- [x] 1.4 Write the `order_items` table with its composite foreign keys, plus the indexes
+- [x] 1.5 Write `create_order`: caller, role, and cart checks
+- [x] 1.6 Finish `create_order`: price lookup, total, inserts, and duplicate handling
+- [x] 1.7 Lock down who can run `create_order`
+- [x] 1.8 Enable Row-Level Security, set the table privileges, and add the read policies
 
 ## 2. Apply the migration
 - [ ] 2.1 Read the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor
