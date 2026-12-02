@@ -15,7 +15,7 @@
 
 ## 4. Forms
 - [x] 4.1 Create `src/app/menu/add-category-form.tsx` using `useActionState`
-- [ ] 4.2 Create `src/app/menu/add-item-form.tsx` with name, price, and category fields
+- [x] 4.2 Create `src/app/menu/add-item-form.tsx` with name, price, and category fields
 
 ## 5. Menu page
 - [ ] 5.1 Create `src/app/menu/page.tsx` with a page shell and a `Suspense` child that starts with `connection()`
