@@ -8,6 +8,10 @@ export type Restaurant = {
   role: Role
 }
 
+export function canSell(role: Role): boolean {
+  return role === 'owner' || role === 'manager' || role === 'cashier'
+}
+
 export async function getCurrentRestaurant(): Promise<Restaurant | null> {
   const supabase = await createClient()
 
