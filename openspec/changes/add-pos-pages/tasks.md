@@ -20,9 +20,9 @@
 - [x] 4.2 Redirect signed-out visitors, users with no restaurant, and kitchen staff
 
 ## 5. Sales page
-- [ ] 5.1 Create `src/app/sales/page.tsx` with the same access checks
-- [ ] 5.2 Read the latest 50 orders with their lines, newest first
-- [ ] 5.3 Show times in Philippine time, with a message when there are no sales
+- [x] 5.1 Create `src/app/sales/page.tsx` with the same access checks
+- [x] 5.2 Read the latest 50 orders with their lines, newest first
+- [x] 5.3 Show times in Philippine time, with a message when there are no sales
 
 ## 6. Dashboard links
 - [ ] 6.1 Show links to the POS and the sales page for owners, managers, and cashiers only
