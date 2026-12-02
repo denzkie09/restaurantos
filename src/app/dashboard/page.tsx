@@ -1,36 +1,46 @@
-import {Suspense} from 'react'
-import {redirect} from 'next/navigation'
-import {createClient} from '@/lib/supabase/server'
-import {connection} from 'next/server'
-import {logOut} from './actions'
-import {getCurrentRestaurant} from '@/lib/restaurant'
+import { Suspense } from 'react'
+import Link from 'next/link'
+import { redirect } from 'next/navigation'
+import { connection } from 'next/server'
+import { createClient } from '@/lib/supabase/server'
+import { getCurrentRestaurant } from '@/lib/restaurant'
+import { logOut } from './actions'
 
-async function DashboardContent(){
-    await connection()
-    
-    const supabase =await createClient()
-    const {data}= await supabase.auth.getClaims()
-    const user = data?.claims
+async function DashboardContent() {
+  await connection()
 
-    if (!user){
-        redirect('/login')
-    }
-    const restaurant =await getCurrentRestaurant()
+  const supabase = await createClient()
+  const { data } = await supabase.auth.getClaims()
+  const user = data?.claims
 
-    if (!restaurant){
-      redirect('/onboarding')
-    }
-    return (
-      <div className="flex flex-col gap-3">
-        <h2 className="text-x1 font-semibold">{restaurant.name}</h2>
-        <p>Signed in as {user.email}</p>
-        <form action={logOut}>
-          <button type="submit" className ="rounded bg-black p-2 text-white">
-            Log out
-          </button>
-        </form>
-      </div>
-    )
+  if (!user) {
+    redirect('/login')
+  }
+
+  const restaurant = await getCurrentRestaurant()
+
+  if (!restaurant) {
+    redirect('/onboarding')
+  }
+
+  return (
+    <div className="flex flex-col gap-3">
+      <h2 className="text-xl font-semibold">{restaurant.name}</h2>
+      <p>Signed in as {user.email}</p>
+
+      <nav>
+        <Link href="/menu" className="underline">
+          Menu
+        </Link>
+      </nav>
+
+      <form action={logOut}>
+        <button type="submit" className="rounded bg-black p-2 text-white">
+          Log out
+        </button>
+      </form>
+    </div>
+  )
 }
 
 export default function DashboardPage() {

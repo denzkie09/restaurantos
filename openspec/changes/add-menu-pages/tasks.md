@@ -18,11 +18,11 @@
 - [x] 4.2 Create `src/app/menu/add-item-form.tsx` with name, price, and category fields
 
 ## 5. Menu page
-- [ ] 5.1 Create `src/app/menu/page.tsx` with a page shell and a `Suspense` child that starts with `connection()`
-- [ ] 5.2 Redirect signed-out visitors to `/login` and users with no restaurant to `/onboarding`
-- [ ] 5.3 Fetch categories and items together with `Promise.all`, and group the items by category
-- [ ] 5.4 Show prices in pesos and mark unavailable items
-- [ ] 5.5 Show the forms and buttons only to owners and managers
+- [x] 5.1 Create `src/app/menu/page.tsx` with a page shell and a `Suspense` child that starts with `connection()`
+- [x] 5.2 Redirect signed-out visitors to `/login` and users with no restaurant to `/onboarding`
+- [x] 5.3 Fetch categories and items together with `Promise.all`, and group the items by category
+- [x] 5.4 Show prices in pesos and mark unavailable items
+- [x] 5.5 Show the forms and buttons only to owners and managers
 
 ## 6. Dashboard link
 - [ ] 6.1 Add a link to `/menu` on the dashboard
