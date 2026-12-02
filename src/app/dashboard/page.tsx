@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { redirect } from 'next/navigation'
 import { connection } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
-import { getCurrentRestaurant } from '@/lib/restaurant'
+import { getCurrentRestaurant, canSell } from '@/lib/restaurant'
 import { logOut } from './actions'
 
 async function DashboardContent() {
@@ -28,10 +28,20 @@ async function DashboardContent() {
       <h2 className="text-xl font-semibold">{restaurant.name}</h2>
       <p>Signed in as {user.email}</p>
 
-      <nav>
+      <nav className="flex gap-4">
         <Link href="/menu" className="underline">
           Menu
         </Link>
+        {canSell(restaurant.role) && (
+          <>
+            <Link href="/pos" className="underline">
+              Point of sale
+            </Link>
+            <Link href="/sales" className="underline">
+              Sales
+            </Link>
+          </>
+        )}
       </nav>
 
       <form action={logOut}>
