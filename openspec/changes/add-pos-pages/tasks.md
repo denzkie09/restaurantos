@@ -1,23 +1,23 @@
 ## 1. Access helper
-- [ ] 1.1 Add `canSell(role)` to `src/lib/restaurant.ts`, true for owner, manager, and cashier
+- [x] 1.1 Add `canSell(role)` to `src/lib/restaurant.ts`, true for owner, manager, and cashier
 
 ## 2. Server Action
-- [ ] 2.1 Create `src/app/pos/actions.ts` with a `completeSale` action and a table of friendly messages by error code
-- [ ] 2.2 Validate the input again on the server: items, quantities, payment method, and amount in pesos
-- [ ] 2.3 Call `create_order` with only ids, quantities, method, amount in centavos, and the client id
-- [ ] 2.4 Read the recorded order and return its real total and amount paid
-- [ ] 2.5 Turn error codes into messages, log anything unknown, and refresh `/sales`
+- [x] 2.1 Create `src/app/pos/actions.ts` with a `completeSale` action and a table of friendly messages by error code
+- [x] 2.2 Validate the input again on the server: items, quantities, payment method, and amount in pesos
+- [x] 2.3 Call `create_order` with only ids, quantities, method, amount in centavos, and the client id
+- [x] 2.4 Read the recorded order and return its real total and amount paid
+- [x] 2.5 Turn error codes into messages, log anything unknown, and refresh `/sales`
 
 ## 3. POS screen (client component)
-- [ ] 3.1 Create `src/app/pos/pos-screen.tsx` with the menu grid grouped by category and the cart state
-- [ ] 3.2 Add the cart lines with quantity buttons, a remove button, a clear button, and the total
-- [ ] 3.3 Add the payment method, the amount paid, the exact-amount button, and the change line
-- [ ] 3.4 Add the lazy client id, its reset on cart changes, and the complete-sale button with its pending state
-- [ ] 3.5 Show the error message, keep the cart on a refusal, and show the confirmation after a sale
+- [x] 3.1 Create `src/app/pos/pos-screen.tsx` with the menu grid grouped by category and the cart state
+- [x] 3.2 Add the cart lines with quantity buttons, a remove button, a clear button, and the total
+- [x] 3.3 Add the payment method, the amount paid, the exact-amount button, and the change line
+- [x] 3.4 Add the lazy client id, its reset on cart changes, and the complete-sale button with its pending state
+- [x] 3.5 Show the error message, keep the cart on a refusal, and show the confirmation after a sale
 
 ## 4. POS page
-- [ ] 4.1 Create `src/app/pos/page.tsx` with access checks and the menu query
-- [ ] 4.2 Redirect signed-out visitors, users with no restaurant, and kitchen staff
+- [x] 4.1 Create `src/app/pos/page.tsx` with access checks and the menu query
+- [x] 4.2 Redirect signed-out visitors, users with no restaurant, and kitchen staff
 
 ## 5. Sales page
 - [ ] 5.1 Create `src/app/sales/page.tsx` with the same access checks
