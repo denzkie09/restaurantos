@@ -6,29 +6,29 @@
 - [x] 1.5 Lock down who can run the function
 
 ## 2. Apply the migration
-- [ ] 2.1 Read the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor
-- [ ] 2.2 Confirm in the Database, Functions list that `daily_sales_report` exists
+- [x] 2.1 Read the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor
+- [x] 2.2 Confirm in the Database, Functions list that `daily_sales_report` exists
 
 ## 3. Verify the function against the spec
-- [ ] 3.1 Set up: Cafe A (owner A, with B as a cashier), Cafe Z owned by nobody, and test orders inserted as the admin with exact times, including a cancelled and a pending order
-- [ ] 3.2 Confirm the order count and total, and compare them with a plain `sum` and `count` query
-- [ ] 3.3 Confirm the list by payment method, that its totals add up to the day's total, and that an unused method is missing
-- [ ] 3.4 Confirm only completed orders count
-- [ ] 3.5 Confirm the best sellers: five at most, highest quantity first, ties broken by total and then name, quantities summed across orders
-- [ ] 3.6 Confirm a renamed or deleted item still counts under the name it had when sold
-- [ ] 3.7 Confirm a day with no sales returns zeros and empty lists
-- [ ] 3.8 Confirm the Philippine day at the edges: 11:30 PM, 12:30 AM, exactly midnight, and one moment before midnight
-- [ ] 3.9 Confirm another restaurant's sales are never counted, and a user with no restaurant gets zeros
-- [ ] 3.10 Confirm a signed-out call and a call with no day are both rejected
+- [x] 3.1 Set up: Cafe A (owner A, with B as a cashier), Cafe Z owned by nobody, and test orders inserted as the admin with exact times, including a cancelled and a pending order
+- [x] 3.2 Confirm the order count and total, and compare them with a plain `sum` and `count` query
+- [x] 3.3 Confirm the list by payment method, that its totals add up to the day's total, and that an unused method is missing
+- [x] 3.4 Confirm only completed orders count
+- [x] 3.5 Confirm the best sellers: five at most, highest quantity first, ties broken by total and then name, quantities summed across orders
+- [x] 3.6 Confirm a renamed or deleted item still counts under the name it had when sold
+- [x] 3.7 Confirm a day with no sales returns zeros and empty lists
+- [x] 3.8 Confirm the Philippine day at the edges: 11:30 PM, 12:30 AM, exactly midnight, and one moment before midnight
+- [x] 3.9 Confirm another restaurant's sales are never counted, and a user with no restaurant gets zeros
+- [x] 3.10 Confirm a signed-out call and a call with no day are both rejected
 
 ## 4. Access helper
-- [ ] 4.1 Add `canViewReports(role)` to `src/lib/restaurant.ts`, true for owner and manager
+- [x] 4.1 Add `canViewReports(role)` to `src/lib/restaurant.ts`, true for owner and manager
 
 ## 5. Reports page
-- [ ] 5.1 Create `src/app/reports/page.tsx` with the access checks and the day read from the address
-- [ ] 5.2 Fall back to today in Philippine time when the day is missing or invalid
-- [ ] 5.3 Call `daily_sales_report` and read its result defensively
-- [ ] 5.4 Show the date picker, the order count, the total, the methods, the best sellers, and the empty state
+- [x] 5.1 Create `src/app/reports/page.tsx` with the access checks and the day read from the address
+- [x] 5.2 Fall back to today in Philippine time when the day is missing or invalid
+- [x] 5.3 Call `daily_sales_report` and read its result defensively
+- [x] 5.4 Show the date picker, the order count, the total, the methods, the best sellers, and the empty state
 
 ## 6. Dashboard link
 - [ ] 6.1 Show a link to `/reports` for owners and managers only

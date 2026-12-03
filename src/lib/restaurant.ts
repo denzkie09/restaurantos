@@ -12,6 +12,10 @@ export function canSell(role: Role): boolean {
   return role === 'owner' || role === 'manager' || role === 'cashier'
 }
 
+export function canViewReports(role: Role): boolean {
+  return role === 'owner' || role === 'manager'
+}
+
 export async function getCurrentRestaurant(): Promise<Restaurant | null> {
   const supabase = await createClient()
 
