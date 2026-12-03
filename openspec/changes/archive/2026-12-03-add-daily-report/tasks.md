@@ -34,15 +34,15 @@
 - [x] 6.1 Show a link to `/reports` for owners and managers only
 
 ## 7. Verify the page against the spec
-- [ ] 7.1 Access: signed out goes to `/login`; a user with no restaurant goes to `/onboarding`; a cashier and kitchen member go to `/dashboard`; an owner and a manager see the report
-- [ ] 7.2 Default day: today in Philippine time, with the picker showing it
-- [ ] 7.3 Choose another day with the picker, and confirm the numbers change
-- [ ] 7.4 Invalid days in the address (`abc`, `2026-02-31`, nothing) fall back to today
-- [ ] 7.5 A future day shows the empty state
-- [ ] 7.6 Totals are shown in pesos, and the cash total is shown
-- [ ] 7.7 The report matches the sales page for the same day: the order count and the total
-- [ ] 7.8 A sale made on `/pos` appears in today's report after a reload
-- [ ] 7.9 Dashboard links: an owner and a manager see Reports, a cashier does not
+- [x] 7.1 Access: signed out goes to `/login`; a user with no restaurant goes to `/onboarding`; a cashier and kitchen member go to `/dashboard`; an owner and a manager see the report
+- [x] 7.2 Default day: today in Philippine time, with the picker showing it
+- [x] 7.3 Choose another day with the picker, and confirm the numbers change
+- [x] 7.4 Invalid days in the address (`abc`, `2026-02-31`, nothing) fall back to today
+- [x] 7.5 A future day shows the empty state
+- [x] 7.6 Totals are shown in pesos, and the cash total is shown
+- [x] 7.7 The report matches the sales page for the same day: the order count and the total
+- [x] 7.8 A sale made on `/pos` appears in today's report after a reload
+- [x] 7.9 Dashboard links: an owner and a manager see Reports, a cashier does not
 - [ ] 7.10 Delete the test data
 
 ## 8. Wrap up
