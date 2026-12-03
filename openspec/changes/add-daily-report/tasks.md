@@ -1,9 +1,9 @@
 ## 1. Write the migration
-- [ ] 1.1 Create `supabase/migrations/20261203000000_add_daily_sales_report.sql`
-- [ ] 1.2 Write `daily_sales_report`: the day check, the caller's restaurant, and the Philippine day range
-- [ ] 1.3 Add the order count, the total, the list by payment method, and the five best sellers
-- [ ] 1.4 Return one `jsonb` summary, with empty lists and zeros for an empty day
-- [ ] 1.5 Lock down who can run the function
+- [x] 1.1 Create `supabase/migrations/20261203000000_add_daily_sales_report.sql`
+- [x] 1.2 Write `daily_sales_report`: the day check, the caller's restaurant, and the Philippine day range
+- [x] 1.3 Add the order count, the total, the list by payment method, and the five best sellers
+- [x] 1.4 Return one `jsonb` summary, with empty lists and zeros for an empty day
+- [x] 1.5 Lock down who can run the function
 
 ## 2. Apply the migration
 - [ ] 2.1 Read the file against the task list, commit it, and run its SQL once in the Supabase SQL Editor

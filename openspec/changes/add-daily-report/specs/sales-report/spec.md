@@ -42,9 +42,13 @@ The database SHALL provide a `daily_sales_report` function that takes a calendar
 ### Requirement: The Philippine day
 The function SHALL treat a calendar day as a day in Philippine time, starting at midnight and ending just before the next midnight.
 
+#### Scenario: Early morning
+- **WHEN** a sale is made at 6:00 AM Philippine time
+- **THEN** it belongs to that Philippine day, even though it is still the previous day in UTC
+
 #### Scenario: Late evening
 - **WHEN** a sale is made at 11:30 PM Philippine time
-- **THEN** it belongs to that Philippine day, even though it is already the next day in UTC
+- **THEN** it belongs to that Philippine day
 
 #### Scenario: Just after midnight
 - **WHEN** a sale is made at 12:30 AM Philippine time
