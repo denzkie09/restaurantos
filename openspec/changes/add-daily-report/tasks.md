@@ -31,7 +31,7 @@
 - [x] 5.4 Show the date picker, the order count, the total, the methods, the best sellers, and the empty state
 
 ## 6. Dashboard link
-- [ ] 6.1 Show a link to `/reports` for owners and managers only
+- [x] 6.1 Show a link to `/reports` for owners and managers only
 
 ## 7. Verify the page against the spec
 - [ ] 7.1 Access: signed out goes to `/login`; a user with no restaurant goes to `/onboarding`; a cashier and kitchen member go to `/dashboard`; an owner and a manager see the report
