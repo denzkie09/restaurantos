@@ -4,7 +4,6 @@ import { redirect } from 'next/navigation'
 import { connection } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { getCurrentRestaurant, canSell, canViewReports } from '@/lib/restaurant'
-import { logOut } from './actions'
 
 async function DashboardContent() {
   await connection()
@@ -48,12 +47,6 @@ async function DashboardContent() {
           </Link>
         )}
       </nav>
-
-      <form action={logOut}>
-        <button type="submit" className="rounded bg-black p-2 text-white">
-          Log out
-        </button>
-      </form>
     </div>
   )
 }

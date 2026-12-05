@@ -1,3 +1,4 @@
+import { cache } from 'react'
 import { createClient } from '@/lib/supabase/server'
 
 export type Role = 'owner' | 'manager' | 'cashier' | 'kitchen'
@@ -16,7 +17,7 @@ export function canViewReports(role: Role): boolean {
   return role === 'owner' || role === 'manager'
 }
 
-export async function getCurrentRestaurant(): Promise<Restaurant | null> {
+export const getCurrentRestaurant = cache(async (): Promise<Restaurant | null> => {
   const supabase = await createClient()
 
   const { data, error } = await supabase
@@ -37,4 +38,4 @@ export async function getCurrentRestaurant(): Promise<Restaurant | null> {
   if (!restaurant) return null
 
   return { id: restaurant.id, name: restaurant.name, role: data.role as Role }
-}
+})
