@@ -5,6 +5,8 @@ import { connection } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { getCurrentRestaurant, canSell, canViewReports } from '@/lib/restaurant'
 
+type Tile = { href: string; label: string; description: string }
+
 async function DashboardContent() {
   await connection()
 
@@ -22,31 +24,41 @@ async function DashboardContent() {
     redirect('/onboarding')
   }
 
-  return (
-    <div className="flex flex-col gap-3">
-      <h2 className="text-xl font-semibold">{restaurant.name}</h2>
-      <p>Signed in as {user.email}</p>
+  const tiles: Tile[] = []
 
-      <nav className="flex flex-wrap gap-4">
-        <Link href="/menu" className="underline">
-          Menu
-        </Link>
-        {canSell(restaurant.role) && (
-          <>
-            <Link href="/pos" className="underline">
-              Point of sale
-            </Link>
-            <Link href="/sales" className="underline">
-              Sales
-            </Link>
-          </>
-        )}
-        {canViewReports(restaurant.role) && (
-          <Link href="/reports" className="underline">
-            Reports
+  if (canSell(restaurant.role)) {
+    tiles.push({ href: '/pos', label: 'Point of sale', description: 'Ring up a sale' })
+  }
+
+  tiles.push({ href: '/menu', label: 'Menu', description: 'See and manage items and prices' })
+
+  if (canSell(restaurant.role)) {
+    tiles.push({ href: '/sales', label: 'Sales', description: 'Recent sales' })
+  }
+
+  if (canViewReports(restaurant.role)) {
+    tiles.push({ href: '/reports', label: 'Reports', description: 'Daily totals and best sellers' })
+  }
+
+  return (
+    <div className="flex flex-col gap-6">
+      <div>
+        <h2 className="text-xl font-semibold">{restaurant.name}</h2>
+        <p className="text-sm text-gray-500">Signed in as {user.email}</p>
+      </div>
+
+      <div className="grid gap-4 sm:grid-cols-2">
+        {tiles.map((tile) => (
+          <Link
+            key={tile.href}
+            href={tile.href}
+            className="flex min-h-24 flex-col justify-center rounded border p-4 hover:bg-gray-50"
+          >
+            <span className="text-lg font-semibold">{tile.label}</span>
+            <span className="text-sm text-gray-500">{tile.description}</span>
           </Link>
-        )}
-      </nav>
+        ))}
+      </div>
     </div>
   )
 }
