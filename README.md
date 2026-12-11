@@ -177,4 +177,4 @@ Built by John Denlie Pahang ([@denzkie09](https://github.com/denzkie09)).
 
 ## License
 
-Not yet chosen. Until a license is added, all rights are reserved.
+Proprietary. Copyright (c) 2026 John Denlie Pahang. All rights reserved. See [LICENSE](LICENSE) for the terms.
